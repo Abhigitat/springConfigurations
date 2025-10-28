@@ -1,6 +1,6 @@
 spring:
   datasource:
-    url: jdbc:mysql://localhost:3306/bajaj_testing
+    url: jdbc:mysql://localhost:3306/bajaj_training
     username: root
     password: root
 
